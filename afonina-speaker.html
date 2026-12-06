@@ -1141,6 +1141,31 @@ html{scroll-snap-type:none!important;scroll-padding-top:var(--nav)}
   .stg2__h{font-size:clamp(42px,12vw,48px)}
   .stg2__s{font-size:clamp(16px,4.4vw,18px);max-width:100%}
 }
+
+/* ═══ 21 · ЭКСПЕРТНАЯ ТЕРРИТОРИЯ ═══ */
+#field{padding-block:clamp(54px,5.2vw,84px)}
+.exp__top{display:flex;flex-direction:column;align-items:center;text-align:center}
+.exp__k{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;
+  color:var(--meta-d);margin:0}
+.exp__h{font-weight:700;font-size:clamp(30px,4vw,58px);line-height:1.02;letter-spacing:-.028em;
+  text-transform:uppercase;color:#F3F0EA;margin:18px 0 0;text-wrap:balance}
+.exp__acc{font-family:var(--ser);font-weight:400;font-size:clamp(24px,2.5vw,35px);line-height:1.15;
+  letter-spacing:-.01em;color:var(--ox-l);margin:20px 0 0;text-wrap:balance}
+.exp__lead{font-size:clamp(17px,1.35vw,20px);line-height:1.55;color:#CAC4B8;
+  margin:26px 0 0;max-width:720px}
+.exp__two{display:grid;grid-template-columns:1fr 1fr;
+  margin-top:clamp(36px,3.6vw,44px);padding-top:clamp(32px,3.2vw,40px);border-top:1px solid var(--ln)}
+.exp__i{padding-right:clamp(26px,3.2vw,60px);min-width:0}
+.exp__i+.exp__i{padding-left:clamp(26px,3.2vw,60px);padding-right:0;border-left:1px solid var(--ln)}
+.exp__t{font-family:var(--ser);font-weight:500;font-size:clamp(27px,2.8vw,39px);line-height:1.08;
+  letter-spacing:-.012em;color:#F3F0EA;margin:0;text-wrap:balance}
+.exp__d{font-size:clamp(17px,1.3vw,19px);line-height:1.55;color:#CAC4B8;margin:14px 0 0;max-width:36ch}
+@media (max-width:760px){
+  .exp__two{grid-template-columns:1fr}
+  .exp__i{padding-right:0}
+  .exp__i+.exp__i{padding-left:0;border-left:0;margin-top:var(--sp-3);
+    padding-top:var(--sp-3);border-top:1px solid var(--ln)}
+}
 </style>
 </head>
 <body>
@@ -1237,35 +1262,22 @@ html{scroll-snap-type:none!important;scroll-padding-top:var(--nav)}
 </section>
 
 <!-- 04 · ЭКСПЕРТНАЯ ТЕРРИТОРИЯ -->
-<section class="s s--graphite s--lg" id="field">
+<section class="s s--graphite" id="field">
   <div class="wrap">
-    <div class="rv">
-      <p class="lbl">Экспертная территория</p>
-      <h2 class="h1 mt-3" style="max-width:min(9em,100%)">Личность предпринимателя</h2>
-      <p class="q q--s ox mt-3">От масштаба бизнеса — к масштабу жизни.</p>
+    <div class="exp__top rv">
+      <p class="exp__k">Экспертная территория</p>
+      <h2 class="exp__h">Личность предпринимателя</h2>
+      <p class="exp__acc">От масштаба бизнеса&nbsp;— к масштабу жизни.</p>
+      <p class="exp__lead">Как внутреннее устройство предпринимателя определяет то, что он создаёт во внешнем мире.</p>
     </div>
-    <div class="rv mt-5">
-      <p class="bd">Наталья Афонина исследует связь между внутренним устройством предпринимателя и тем, что он создаёт во внешнем мире. Как его жизненный опыт, убеждения, привычные стратегии и представления о себе отражаются на бизнесе, отношениях, решениях и возможностях дальнейшего развития.</p>
-      <p class="bd mt-3">В основе выступлений — сочетание собственного предпринимательского опыта, интегративной коучинг-психологии и практической работы с собственниками бизнеса.</p>
-    </div>
-    <div class="two rv">
-      <div>
-        <p class="two__t">Предприниматель и его бизнес</p>
-        <ul class="kn__out">
-          <li>Психологические предпосылки роста.</li>
-          <li>Адаптивность и принятие решений.</li>
-          <li>Лидерство и партнёрство.</li>
-          <li>Внутренние ограничения масштабирования.</li>
-        </ul>
+    <div class="exp__two rv">
+      <div class="exp__i">
+        <h3 class="exp__t">Предприниматель и его бизнес</h3>
+        <p class="exp__d">Психология роста, принятия решений, лидерства и партнёрства.</p>
       </div>
-      <div>
-        <p class="two__t">Предприниматель и его жизнь</p>
-        <ul class="kn__out">
-          <li>Привычные стратегии достижения.</li>
-          <li>Удовлетворённость жизнью.</li>
-          <li>Собственные желания и ценности.</li>
-          <li>Свобода выбора и следующий жизненный этап.</li>
-        </ul>
+      <div class="exp__i">
+        <h3 class="exp__t">Предприниматель и его жизнь</h3>
+        <p class="exp__d">Личные амбиции, качество жизни, свобода выбора и смысл дальнейших достижений.</p>
       </div>
     </div>
   </div>
