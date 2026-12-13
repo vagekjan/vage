@@ -1168,25 +1168,28 @@ html{scroll-snap-type:none!important;scroll-padding-top:var(--nav)}
 }
 
 /* ═══ 22 · ПОВОРОТ К АУДИТОРИИ ═══ */
-#turn{padding-block:clamp(72px,7.4vw,124px)}
-.trn{display:grid;grid-template-columns:55fr 45fr;gap:clamp(36px,5vw,96px);align-items:start}
-.trn__h{font-family:var(--ser);font-weight:400;font-size:clamp(36px,5.2vw,76px);line-height:1.06;
-  letter-spacing:-.015em;color:#F3F0EA;margin:0}
-.trn__h em{font-style:normal;color:var(--ox-l)}
-.trn__tx{padding-top:clamp(6px,1vw,14px)}
-.trn__p{font-size:clamp(17px,1.35vw,20px);line-height:1.6;color:var(--sc);margin:0;max-width:42ch}
+#turn{padding-block:clamp(72px,7.4vw,120px)}
+.trn{display:flex;flex-direction:column;align-items:center;text-align:center}
+.trn__h{margin:0;display:grid;gap:clamp(4px,.5vw,8px)}
+.trn__l1{font-family:var(--ser);font-weight:400;font-size:clamp(28px,3.9vw,56px);line-height:1.08;
+  letter-spacing:-.012em;color:var(--ink)}
+.trn__l2{font-weight:700;font-size:clamp(38px,6.1vw,88px);line-height:1;letter-spacing:-.035em;
+  text-transform:uppercase;color:var(--ink)}
+.trn__l3{font-family:var(--ser);font-weight:400;font-size:clamp(30px,4.4vw,64px);line-height:1.06;
+  letter-spacing:-.012em;color:var(--ox)}
+.trn__rule{display:block;width:84px;height:1.5px;background:var(--ox);
+  margin-top:clamp(22px,2.4vw,34px)}
+.trn__p{font-size:clamp(16.5px,1.3vw,19px);line-height:1.6;color:var(--sc);
+  margin:clamp(24px,2.4vw,34px) 0 0;max-width:62ch}
 .trn__p+.trn__p{margin-top:var(--sp-3)}
-.trn__lnk{display:inline-flex;align-items:baseline;gap:.6em;margin-top:clamp(26px,2.6vw,38px);
-  font-size:15px;letter-spacing:.04em;font-weight:600;color:var(--ox-l);text-decoration:none;
-  border-bottom:1px solid var(--ox-l);padding-bottom:5px;transition:opacity .25s}
-.trn__lnk:hover{opacity:.72}
-@media (max-width:860px){
-  .trn{grid-template-columns:1fr;gap:var(--sp-4)}
-  .trn__tx{padding-top:0}
+.trn__btn{display:inline-flex;align-items:center;gap:1em;background:var(--ox);color:#F3F0EA;
+  text-decoration:none;font-size:clamp(14px,1.2vw,17px);letter-spacing:.02em;font-weight:500;
+  padding:clamp(16px,1.5vw,22px) clamp(34px,3.2vw,54px);margin-top:clamp(30px,3vw,46px);
+  transition:background-color .25s}
+.trn__btn:hover{background:#7d3030}
+@media (max-width:620px){
   .trn__p{max-width:100%}
-}
-@media (max-width:520px){
-  .trn__h{font-size:clamp(30px,8.4vw,38px);line-height:1.12}
+  .trn__btn{width:100%;justify-content:center}
 }
 </style>
 </head>
@@ -1508,14 +1511,17 @@ html{scroll-snap-type:none!important;scroll-padding-top:var(--nav)}
 </section>
 
 <!-- 05c · ПОВОРОТ: НАЧНЁМ С ВАШЕЙ АУДИТОРИИ -->
-<section class="s s--umber" id="turn">
+<section class="s s--ivory" id="turn">
   <div class="wrap trn">
-    <h2 class="trn__h rv">Но давайте начнём<br>не с темы,<br><em>а с вашей аудитории</em></h2>
-    <div class="trn__tx rv">
-      <p class="trn__p">С какими вызовами она сталкивается сегодня? На какие вопросы пока не находит убедительных ответов?</p>
-      <p class="trn__p">Возможно, именно здесь скрывается тема нового выступления, которое мы можем создать специально для вашего мероприятия.</p>
-      <a class="trn__lnk" href="https://t.me/natalia_afonina" target="_blank" rel="noopener">Обсудить идею <span aria-hidden="true">&rarr;</span></a>
-    </div>
+    <h2 class="trn__h rv">
+      <span class="trn__l1">Но давайте начнём</span>
+      <span class="trn__l2">Не с темы,</span>
+      <span class="trn__l3">а с вашей аудитории</span>
+    </h2>
+    <span class="trn__rule rv" aria-hidden="true"></span>
+    <p class="trn__p rv">С какими вызовами она сталкивается сегодня? На какие вопросы пока не находит убедительных ответов?</p>
+    <p class="trn__p rv">Возможно, именно здесь скрывается тема нового выступления, которое мы можем создать специально для вашего мероприятия.</p>
+    <a class="trn__btn rv" href="https://t.me/natalia_afonina" target="_blank" rel="noopener">Обсудить идею <span aria-hidden="true">&rarr;</span></a>
   </div>
 </section>
 
