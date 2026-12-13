@@ -1166,6 +1166,28 @@ html{scroll-snap-type:none!important;scroll-padding-top:var(--nav)}
   .exp__i+.exp__i{padding-left:0;border-left:0;margin-top:var(--sp-3);
     padding-top:var(--sp-3);border-top:1px solid var(--ln)}
 }
+
+/* ═══ 22 · ПОВОРОТ К АУДИТОРИИ ═══ */
+#turn{padding-block:clamp(72px,7.4vw,124px)}
+.trn{display:grid;grid-template-columns:55fr 45fr;gap:clamp(36px,5vw,96px);align-items:start}
+.trn__h{font-family:var(--ser);font-weight:400;font-size:clamp(36px,5.2vw,76px);line-height:1.06;
+  letter-spacing:-.015em;color:#F3F0EA;margin:0}
+.trn__h em{font-style:normal;color:var(--ox-l)}
+.trn__tx{padding-top:clamp(6px,1vw,14px)}
+.trn__p{font-size:clamp(17px,1.35vw,20px);line-height:1.6;color:var(--sc);margin:0;max-width:42ch}
+.trn__p+.trn__p{margin-top:var(--sp-3)}
+.trn__lnk{display:inline-flex;align-items:baseline;gap:.6em;margin-top:clamp(26px,2.6vw,38px);
+  font-size:15px;letter-spacing:.04em;font-weight:600;color:var(--ox-l);text-decoration:none;
+  border-bottom:1px solid var(--ox-l);padding-bottom:5px;transition:opacity .25s}
+.trn__lnk:hover{opacity:.72}
+@media (max-width:860px){
+  .trn{grid-template-columns:1fr;gap:var(--sp-4)}
+  .trn__tx{padding-top:0}
+  .trn__p{max-width:100%}
+}
+@media (max-width:520px){
+  .trn__h{font-size:clamp(30px,8.4vw,38px);line-height:1.12}
+}
 </style>
 </head>
 <body>
@@ -1483,6 +1505,18 @@ html{scroll-snap-type:none!important;scroll-padding-top:var(--nav)}
   </div>
   <button class="kc__less"><span>Свернуть</span> <i aria-hidden="true">—</i></button>
   </div></div>
+</section>
+
+<!-- 05c · ПОВОРОТ: НАЧНЁМ С ВАШЕЙ АУДИТОРИИ -->
+<section class="s s--umber" id="turn">
+  <div class="wrap trn">
+    <h2 class="trn__h rv">Но давайте начнём<br>не с темы,<br><em>а с вашей аудитории</em></h2>
+    <div class="trn__tx rv">
+      <p class="trn__p">С какими вызовами она сталкивается сегодня? На какие вопросы пока не находит убедительных ответов?</p>
+      <p class="trn__p">Возможно, именно здесь скрывается тема нового выступления, которое мы можем создать специально для вашего мероприятия.</p>
+      <a class="trn__lnk" href="https://t.me/natalia_afonina" target="_blank" rel="noopener">Обсудить идею <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
 </section>
 
 <!-- 06 · О НАТАЛЬЕ -->
